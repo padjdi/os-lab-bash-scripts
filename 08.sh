@@ -1,7 +1,5 @@
 #!/bin/bash
 
-
-
 read -p "First Number: " num1
 read -p "Second Number: " num2
 read -p "Third Number: " num3
